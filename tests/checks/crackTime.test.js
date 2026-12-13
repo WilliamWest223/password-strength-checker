@@ -19,3 +19,8 @@ test("formatDuration picks a readable unit", () => {
   assert.equal(formatDuration(2 * 86400), "2.0 days");
   assert.match(formatDuration(1e30), /e\+\d+ years$/);
 });
+
+test("formatDuration caps absurdly long times", () => {
+  assert.equal(formatDuration(Infinity), "more than 1e+30 years");
+  assert.equal(formatDuration(1e60), "more than 1e+30 years");
+});
