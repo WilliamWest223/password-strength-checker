@@ -2,7 +2,7 @@
   "name": "password-strength-checker",
   "version": "0.1.0",
   "private": true,
-  "description": "CLI scaffold for a CSCE 201 password strength checker.",
+  "description": "CLI password strength checker for CSCE 201.",
   "type": "module",
   "bin": {
     "password-strength": "./src/cli.js"
